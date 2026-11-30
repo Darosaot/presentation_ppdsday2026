@@ -16,5 +16,5 @@ WHERE {
   BIND (replace(?identifierValue, ?identifierPattern, ?numberGroup) AS ?numberPart)
   BIND (IRI(CONCAT("https://ted.europa.eu/en/notice/-/detail/", ?numberPart, "-", ?yearPart)) AS ?noticeTEDuri)
 }
-LIMIT 5
+LIMIT 15
 ```
