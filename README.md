@@ -1,6 +1,6 @@
 # PPDS Day 2026 — New possibilities
 
-The [published presentation](https://darosaot.github.io/presentation_ppdsday2026/) is a 19-slide Reveal.js deck covering the PPDS data flow, dashboards, exploration tools, SPARQL, and AI. The former v2 URL redirects here and maps its old slide links; the previous source remains in Git history.
+The [published presentation](https://darosaot.github.io/slides/ppds-day-2026/) is a 19-slide Reveal.js deck covering the PPDS data flow, dashboards, exploration tools, SPARQL, and AI. It is now maintained in the private `Darosaot/presentations` source repository and published through the consolidated [presentation archive](https://darosaot.github.io/slides/). This repository remains available for history and redirects its Pages root to the new location.
 
 ## Present and test
 
